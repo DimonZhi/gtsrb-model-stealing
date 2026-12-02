@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Датасет GTSRB (~700 МБ) — скачивается автоматически через torchvision
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Временные файлы блокировки Word/LibreOffice
+.~*
+~$*
+
+# Текст задания (материал курса)
+Практическое_задание_2_Функциональная_кража_модели.docx
+
+# Результаты экспериментов: веса суррогатов
+results/*.pt
+
+# Отчёт в docx (титул с подписью) и его сборщик (зависит от шаблона вне репозитория)
+*_ПР2_кража.docx
+build_docx.py
